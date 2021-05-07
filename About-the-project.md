@@ -1,5 +1,3 @@
-## About the project
-
 Graphs are a widely used tool due to their great ability to model complex networks. Unfortunately, finding representative data sets of reality is a problem for many professionals in various fields. This has motivated the construction of tools that allow generating graphs artificially. In that sense, `R3MAT` is a method designed to produce synthetic graphs whose characteristics resemble those that occur in the real world (eg. power law distribution). Despite its good performance compared to other generators, `R3MAT` has trouble generating very large graphs. Furthermore, the largest graph that can be generated is limited by the amount of data that can be managed in the main memory of a computer.
 
 In this work distributed variants based on `R3MAT` are studied, with the aim of reducing the execution time and at the same time supporting the generation of graphs larger than `R3MAT`. To do this, methods are designed and implemented using Hadoop - MapReduce, which are subsequently evaluated in terms of efficiency (execution time), scalability (graph size) and realism (power-law).
